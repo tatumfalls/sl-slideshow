@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SL Slideshow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    html,body{margin:0;height:100%;background:#000}
+    #slide{width:100vw;height:100vh;object-fit:contain;background:#000}
+  </style>
+</head>
+<body>
+  <img id="slide" src="https://dl.dropboxusercontent.com/scl/fi/bxc3qtbqqo0jktxz60aka/picture-dance-17.jpg?rlkey=6g9mrx5y08mey4nwj21b56wcq&st=nn4u28kv" alt="">
+  <script>
+    const pics = [
+      "https://dl.dropboxusercontent.com/scl/fi/bxc3qtbqqo0jktxz60aka/picture-dance-17.jpg?rlkey=6g9mrx5y08mey4nwj21b56wcq&st=nn4u28kv",
+      "https://dl.dropboxusercontent.com/scl/fi/3l3n14y9z9wnwc5dar48h/picture-dance-18.jpg?rlkey=sdtb16muvkttcdfv2i0635223&st=6t7doj13",
+      "https://dl.dropboxusercontent.com/scl/fi/cfydqrn7tl2p7nmuin8oz/Picture-dance-19.png?rlkey=ghpudof2okuzcmcirsqgx40hm&st=vq4gx0an",
+      "https://dl.dropboxusercontent.com/scl/fi/z7hp29rjtm9rc9e09a5yg/picture-dance-20.jpg?rlkey=ny77dv7jumror8i1uqfse502d&st=xclr3a1c",
+      "https://dl.dropboxusercontent.com/scl/fi/beofkp7md1yewsm7bef2u/picture-dance-21.jpg?rlkey=fey605y7avikk7hl10901c50j&st=q4pqccj5",
+      "https://dl.dropboxusercontent.com/scl/fi/mwaskkxpsl3sr28dqcp5c/picture-dance-22.jpg?rlkey=uttir6qyssefhwi6t1ysqwoll&st=njfs01wi",
+      "https://dl.dropboxusercontent.com/scl/fi/4wpzdtb1y439n28kvf45n/picture-dance-23.png?rlkey=fsyxmeh8ikq3siy1howaw4y7j&st=4z6h3tx9",
+      "https://dl.dropboxusercontent.com/scl/fi/k9eezjwptm7f619r2hhvj/picture-dance-24.jpg?rlkey=10hiz8nnnn449ddqyo4fn8yqh&st=uk861eoo",
+      "https://dl.dropboxusercontent.com/scl/fi/mrys14pb7hurnor4ozuz0/picture-dance-25.png?rlkey=7695335b3y205w35m4l8xmjom&st=ki86x69a",
+      "https://dl.dropboxusercontent.com/scl/fi/7vj1hesnbsg2qrat60agz/picture-dance-26.jpg?rlkey=wq2xt56a9oxt2btv1i8v1utky&st=3a5xdt5u",
+      "https://dl.dropboxusercontent.com/scl/fi/3mpnjrscwo0idhfr6t0j0/picture-dance-27.png?rlkey=jrun4arpaxbz78i5pxvq031a5&st=oh2mphbo",
+      "https://dl.dropboxusercontent.com/scl/fi/xshsbilk5e4glv3l17qh8/picture-dance-28.png?rlkey=os9g3ck30ufke27qchm3450k0&st=cczdbrlp",
+      "https://dl.dropboxusercontent.com/scl/fi/eg4hoe5cplnfemmdxv3kx/picture-dance-29.png?rlkey=x6j961hmmp4dux3vyodav3edy&st=uhetp2k3",
+      "https://dl.dropboxusercontent.com/scl/fi/tbb5i67be5l7gpx3a87hy/picture-dance-30.jpg?rlkey=xtem9987st7r9dm7u31ttdsz7&st=dt0basqz"
+    ];
+    const img = document.getElementById('slide');
+    let i = 0;
+    const MS = 3000; // change to 5000 for 5s per picture
+    setInterval(() => { i = (i+1) % pics.length; img.src = pics[i]; }, MS);
+  </script>
+</body>
+</html>
